@@ -1,0 +1,21 @@
+# Interactive Components Library - LLM Reference
+
+## Usage
+Import components from the library and use in React projects.
+
+```tsx
+import { Button, Switch, Checkbox } from './components';
+
+<Button variant="primary">Click me</Button>
+<Switch />
+<Checkbox />
+```
+
+## Components
+- Button: variants default/primary, supports disabled. States: hover, active (scale).
+- Switch: toggle on/off with click.
+- Checkbox: controlled checked state.
+
+## TODO
+All visual tokens (colors, radii, sizes, animations) need to be aligned with the source Figma file "交互组件".
+Please provide Figma details to complete the library.
